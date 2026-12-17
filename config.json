@@ -1,0 +1,14 @@
+{
+  "Servers": [
+    {
+      "Name": "Soul State OMP | CBT",
+      "Address": "localhost:7777"
+    }
+  ],
+  "DiscordUrl": "",
+  "VersionUrl": "",
+  "LatestVersion": "",
+  "UpdateUrl": "",
+  "DownloadUrl": "",
+  "ReleaseFeed": ""
+}
