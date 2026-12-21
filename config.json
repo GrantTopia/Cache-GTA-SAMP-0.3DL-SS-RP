@@ -3,6 +3,10 @@
     {
       "Name": "Soul State OMP | CBT",
       "Address": "localhost:7777"
+    },
+    {
+      "Name": "Soul State OMP | CBT 2",
+      "Address": "localhost:1111"
     }
   ],
   "DiscordUrl": "https://vk.ru/knikvs",
