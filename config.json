@@ -19,5 +19,5 @@
   "UpdateUrl": "",
   "UpdateSha256": "8ABA9DAAE3CD553D263B8FFA1DF202A2BC00106E6079C21AF3C7B1FB1D8C6626",
   "DownloadUrl": "https://granttopia.fun/Game.zip",
-  "ReleaseFeed": ""
+  "ReleaseFeed": "https://raw.githubusercontent.com/GrantTopia/Cache-GTA-SAMP-0.3DL-SS-RP/main/release.json"
 }
